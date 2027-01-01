@@ -3,7 +3,7 @@ WORKDIR /app
 EXPOSE 8080
 COPY pom.xml .
 COPY src ./src
-RUN maven clean package
+RUN mvn clean package
 RUN mv target/shipping.jar shipping.jar
 CMD ["java", "-jar", "shipping.jar"]
 
