@@ -1,5 +1,5 @@
 services:
- mongodb:
+  mongodb:
    image: mongodb:1.0.0
    build: ./mongodb
    container_name: mongodb
